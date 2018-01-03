@@ -31,6 +31,29 @@
 
 >将web service进行UDDI注册发布,UDDI是一种创建注册表服务的规范,以便大家将自己的web service进行注册发布供使用者查找.然而当服务提供者想将自己的web service向全世界公布，以便外部找到其服务时，那么服务提供者可以将自己的web service注册到相应的UDDI商用注册网站，目前全球有IBM等4家UDDI商用注册网站。因为WSDL文件中已经给定了web service的地址URI，外部可以直接通过WSDL提供的URI进行相应的web service调用。所以UDDI并不是一个必需的web service组件，服务方完全可以不进行UDDI的注册。
 
+### SOAP Webservice和Restful Webservice
+
+>首先需要理解就是SOAP偏向于面向活动，有严格的规范和标准，包括安全，事务等各个方面的内容，同时SOAP强调操作方法和操作对象的分离，有WSDL文件规范和XSD文件分别对其定义。而REST强调面向资源，只要我们要操作的对象可以抽象为资源即可以使用REST架构风格。
+
+#### rest的思想
+
+* 面向资源的接口设计
+
+* 抽象操作为基础的CRUD
+
+* Http是应用协议而非传输协议
+
+* 无状态，自包含
+
+#### 比较：
+
+* 成熟度(总的来说SOAP在成熟度上优于REST)
+
+* 效率和易用性(REST更胜一筹)　
+
+* 安全性
+>SOAP在安全方面是通过使用XML-Security和XML-Signature两个规范组成了WS-Security来实现安全控制的。
+>REST没有任何规范对于安全方面作说明，同时现在开放REST风格API的网站主要分成两种，一种是自定义了安全信息封装在消息中（其实这和SOAP没有什么区别），另外一种就是靠硬件SSL来保障,但是这只能够保证点到点的安全，如果是需要多点传输的话SSL就无能为力了。
 -------
 本文参考：[webservice:(1)新手搭建调用webservice那些坑](https://www.jianshu.com/p/2fe4d0e2bb1b)
 
