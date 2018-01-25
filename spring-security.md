@@ -11,7 +11,6 @@
 
 5. 通过调用 SecurityContextHolder.getContext().setAuthentication(...) 将 AuthenticationManager 返回的 Authentication 对象赋予给当前的 SecurityContext。
 
-
    ![实现流程](https://github.com/XiaoMeimei/Notes/blob/master/work%20flow.jpg)
 
 ### spring security 具体实现
