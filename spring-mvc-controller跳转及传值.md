@@ -2,12 +2,16 @@
 
 > #### 1. ModelMap中put()方法和addAttribute()方法区别：
 
-`public ModelMap addAttribute(String attributeName, Object attributeValue){
+　addAttribute是不允许添加空值的key，put是允许的。
 
-   Assert.notNull(attributeName, "Model attribute name must not be null"); 
+```
+public ModelMap addAttribute(String attributeName, Object attributeValue){
+
+   Assert.notNull(attributeName, "Model attribute name must not be null");
 
    put(attributeName, attributeValue);  
 
    return this;  
 
-}`
+}
+```
