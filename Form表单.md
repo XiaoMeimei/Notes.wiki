@@ -1,7 +1,7 @@
 ### form表单提交的两种方式：
 
 #### 1.表单submit方式提交：
-
+```
     <form id='addForm' action='UserAdd.action' type='post'>
 
      <label for='uname'>用户名</label>：<input type='text' name='uname' id='uname'><br>
@@ -13,6 +13,7 @@
      <input type="submit" class="button" value="submit" />
 
     </form>
+```
 		
 > 点击submit按钮，即可以post方式提交到action所指的路径，（type="submit"！！！）
 
