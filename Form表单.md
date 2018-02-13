@@ -96,6 +96,14 @@
 
 `"uname=alice&mobileIpt=110&birthday=1983-05-12"`
 
+### form表单enctype属性
+
+>普通表单提交
+
+>文件提交
+
+[Multipart/form-data POST文件上传](https://www.cnblogs.com/chengdabelief/p/6684612.html)
+
 ### 总结：
 
 所以，本文要说的是，在jquery的ajax函数中，可以传入3种类型的数据
@@ -116,7 +124,7 @@
 
 补充：
 
-> 其实提取表单数据的话只需要serialize()方法直接获取"uname=alice&mobileIpt=110&birthday=1983-05-12"这样的就可以了。
+> **其实提取表单数据的话只需要serialize()方法直接获取"uname=alice&mobileIpt=110&birthday=1983-05-12"这样的就可以了。**
 
 ### jquery.Form插件！！！
 
