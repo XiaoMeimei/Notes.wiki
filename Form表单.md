@@ -105,6 +105,8 @@
 
 [Multipart/form-data POST文件上传](https://www.cnblogs.com/chengdabelief/p/6684612.html)
 
+[File Upload with Spring MVC](http://www.baeldung.com/spring-file-upload)
+
 ### 总结：
 
 所以，本文要说的是，在jquery的ajax函数中，可以传入3种类型的数据
