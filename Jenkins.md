@@ -1,0 +1,1 @@
+[jenkins+maven+svn实现简单的一键发布](https://blog.csdn.net/pein_zero/article/details/52597615#comments)
