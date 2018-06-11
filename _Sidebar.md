@@ -1,1 +1,1 @@
-1.[随笔](https://github.com/XiaoMeimei/Notes/wiki/%E9%9D%A2%E8%AF%95)
+1.[java笔记](https://github.com/XiaoMeimei/Notes/wiki/java%E7%AC%94%E8%AE%B0)
