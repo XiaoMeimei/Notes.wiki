@@ -18,5 +18,8 @@
 
 #### 4. [mybatis parametertype 多个参数](http://blog.csdn.net/lixld/article/details/77980443)
 
+#### 4. [mybatis 大字段Clob读取问题](https://blog.csdn.net/u010670151/article/details/52210333)
+
+
 
  
