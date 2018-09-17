@@ -1,4 +1,4 @@
-#### InfluxDB的安装配置
+#### 一、InfluxDB的安装配置
  > 1. 下载InfluxDB
  > 2. windows版本解压后修改influxdb.conf
  > 3. 已修改过的config文件打开influxdb **`influxd -config influxdb.conf`**
@@ -6,7 +6,7 @@
 
 安装配置参考文章：[性能工具之JMeter+InfluxDB+Grafana打造压测可视化实时监控](https://mp.weixin.qq.com/s/nUNAz3Gma9fwoFNFA9Orog)
 
-#### Grafana的安装配置
+#### 二、Grafana的安装配置
 
 Grafana是一个开源软件，拥有丰富的指标仪表盘和图形编辑器，适用Graphite, Elasticsearch, OpenTSDB, Prometheus，InfluxDB。简单点说就是一套开源WEB可视化平台。
 
@@ -26,7 +26,7 @@ Grafana是一个开源软件，拥有丰富的指标仪表盘和图形编辑器�
 
 后面两种要求Jmeter的版本在3.2及以上，具体步骤参考[如何使用Grafana显示Jmeter数据（二）](https://www.blazemeter.com/blog/how-to-use-grafana-to-monitor-jmeter-non-gui-results-part-2)
 
-#### InfluxDB的使用介绍
+#### 三、InfluxDB的使用介绍
 
 
 
