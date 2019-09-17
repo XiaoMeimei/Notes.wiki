@@ -204,6 +204,8 @@ public Class<?> loadClass(String name) throws ClassNotFoundException
 
 >1.Spring DI 和 Ioc
 
+https://blog.csdn.net/xyh820/article/details/7303330/
+
 * IoC和DI由什么关系呢？其实它们是同一个概念的不同角度描述。相对IoC 而言，“依赖注入”明确描述了“被注入对象依赖IoC容器配置依赖对象”。
 
 * **依赖注入**：将本来由对象自己管理依赖关系转为由框架来创建和管理它们的依赖关系，实现了松耦合。
